@@ -158,6 +158,11 @@ If you find this curated list helpful, please consider:
 
   MIT-licensed unified API gateway translating 100+ cloud and self-hosted inference endpoints into a single OpenAI-compatible API with spend tracking and rate limits.
 
+- **[ai-panel (`ai-dashboad/ai-panel`)](https://github.com/ai-dashboad/ai-panel)** [![GitHub Repo stars](https://img.shields.io/github/stars/ai-dashboad/ai-panel?style=social&color=white)](https://github.com/ai-dashboad/ai-panel/stargazers)  
+
+  MIT-licensed self-hosted AI API gateway in Go (Kratos) and React, with OpenAI and Anthropic compatibility and cross-protocol conversion, multi-upstream key pools with automatic failover, RPM/TPM rate limits, and prepaid usage billing.
+
+
 
 
 - **[KoboldCpp (`LostRuins/koboldcpp`)](https://github.com)**  
